@@ -1,0 +1,27 @@
+.card {
+  width: 280px;
+  margin: 20px auto;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.product-name {
+  color: #0077cc;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.product-price {
+  color: #333;
+  font-weight: bold;
+}
+
+.product-description {
+  color: #555;
+  font-size: 14px;
+}
