@@ -1,0 +1,77 @@
+/* General Page Style */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, pink, #f1f8e9);
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+  background: rgb(211, 14, 31);
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1 {
+  color: #dd324e;
+  margin-bottom: 40px;
+}
+
+h2{
+  color:blueviolet;
+  margin-top:20px;
+}
+
+/* Section Style */
+.media-section {
+  margin-bottom: 40px;
+  padding: 20px;
+  border: 2px solid #66b60bad;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.media-section:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(100, 181, 246, 0.5);
+}
+
+/* Image Styling */
+.media-image {
+  width: 60%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+
+/* Audio & Video Controls */
+.media-audio,
+.media-video {
+  margin-top: 10px;
+  border-radius: 10px;
+  outline: none;
+}
+
+/* Iframe Styling */
+.media-iframe {
+  border-radius: 10px;
+  margin-top: 10px;
+  border: 3px solid #81c784;
+}
+
+/* Marquee Styling */
+.media-marquee {
+  background-color: #c8e6c9;
+  color: #1b5e20;
+  font-weight: bold;
+  font-size: 1.1rem;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.2);
+}
